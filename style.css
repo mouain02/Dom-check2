@@ -1,0 +1,33 @@
+/* Center content and add spacing */
+.container {
+  text-align: center;
+  margin-top: 50px;
+  font-family: Arial, sans-serif;
+}
+
+/* Style the color box */
+#color-box {
+  width: 200px;
+  height: 200px;
+  background-color: lightgray;
+  margin: 20px auto;
+  border-radius: 10px;
+  border: 2px solid #000;
+  transition: background-color 0.3s ease;
+}
+
+/* Style the button */
+#change-color-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+#change-color-btn:hover {
+  background-color: #0056b3;
+}
